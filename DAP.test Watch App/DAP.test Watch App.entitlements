@@ -1,0 +1,39 @@
+<!--<!--<?xml version="1.0" encoding="UTF-8"?>-->-->
+<!--<!--<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">-->-->
+<!--<!--<plist version="1.0">-->-->
+<!--<!--<dict>-->-->
+<!--<!--    <!-- App Group capability (only keep this if your app uses shared containers) -->-->-->
+<!--<!--    <key>com.apple.security.application-groups</key>-->-->
+<!--<!--    <array>-->-->
+<!--<!--        <string>group.com.bashir.MotionDAPApp</string>-->-->
+<!--<!--    </array>-->-->
+<!--<!--</dict>-->-->
+<!--<!--</plist>-->-->
+
+
+
+<key>UIFileSharingEnabled</key>
+<true/>
+
+<key>com.apple.developer.healthkit</key>
+<true/>
+
+<key>NSHealthShareUsageDescription</key>
+<string>This app reads your heart rate data to monitor your activity.</string>
+
+<key>NSHealthUpdateUsageDescription</key>
+<string>This app writes health data to track your workouts.</string>
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>This app uses compass data (magnetometer) to determine orientation.</string>
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>This app uses compass data (magnetometer) to determine orientation.</string>
+
+<key>NSHealthShareUsageDescription</key>
+<string>This app reads your heart rate data to monitor your activity.</string>
+
+<key>NSHealthUpdateUsageDescription</key>
+<string>This app writes health data to track your workouts.</string>
+
+
